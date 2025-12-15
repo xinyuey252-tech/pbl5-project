@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe:*)",
+      "Bash(tasklist:*)",
+      "Bash(netstat:*)",
+      "Bash(mvn clean compile:*)",
+      "Bash(mvn tomcat7:run:*)",
+      "Bash(mvn clean:*)",
+      "Bash(curl:*)",
+      "Bash(mvn tomcat7:run-war:*)",
+      "Bash(taskkill:*)",
+      "Bash(cmd:*)",
+      "Bash(powershell:*)",
+      "Bash(mvn package:*)",
+      "Bash(dir:*)",
+      "Bash(mysql:*)",
+      "Bash(timeout:*)",
+      "Bash(mvn compile:*)",
+      "Bash(findstr:*)",
+      "Bash(mkdir:*)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(set DJANGO_SETTINGS_MODULE=recipe_backend.settings_sqlite:*)"
+    ]
+  }
+}

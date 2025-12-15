@@ -1,0 +1,28 @@
+菜谱图片下载链接集合
+======================
+
+1. 油焖大虾 (you-men-da-xia.jpg)
+   - 链接1: https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&h=600&fit=crop&auto=format
+   - 链接2: https://images.unsplash.com/photo-1521305917339-1a78a92330d5?w=800&h=600&fit=crop&auto=format
+   - 链接3: https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg?w=800&h=600&fit=crop&auto=compress
+
+2. 糖醋排骨 (tang-cu-pai-gu.jpg)
+   - 链接1: https://images.unsplash.com/photo-1562967914-601656a3c81a?w=800&h=600&fit=crop&auto=format
+   - 链接2: https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg?w=800&h=600&fit=crop&auto=compress
+   - 链接3: https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&h=600&fit=crop&auto=format
+
+3. 可乐鸡翅 (ke-le-ji-chi.jpg)
+   - 链接1: https://images.unsplash.com/photo-1529692236671-f1f6cf9d35e9?w=800&h=600&fit=crop&auto=format
+   - 链接2: https://images.pexels.com/photos/606116/pexels-photo-606116.jpeg?w=800&h=600&fit=crop&auto=compress
+   - 链接3: https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&h=600&fit=crop&auto=format
+
+4. 白灼生菜 (bai-zhuo-sheng-cai.jpg)
+   - 链接1: https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800&h=600&fit=crop&auto=format
+   - 链接2: https://images.pexels.com/photos-708587/pexels-photo-708587.jpeg?w=800&h=600&fit=crop&auto=compress
+   - 链接3: https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&h=600&fit=crop&auto=format
+
+更多美食图片资源:
+- 中式菜谱: https://images.unsplash.com/search?q=chinese+food
+- 家常菜: https://images.unsplash.com/search?q=homemade+food
+- 亚洲料理: https://images.unsplash.com/search?q=asian+cuisine
+- 健康蔬菜: https://images.unsplash.com/search?q=vegetables+food

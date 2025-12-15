@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yxy.dao.RecipeDao">
+
+    <resultMap id="recipeResultMap" type="com.yxy.po.Recipe">
+        <id property="id" column="id"/>
+        <result property="title" column="title"/>
+        <result property="description" column="description"/>
+        <result property="ingredients" column="ingredients"/>
+        <result property="steps" column="steps"/>
+        <result property="category" column="category"/>
+        <result property="difficulty" column="difficulty"/>
+        <result property="cookTime" column="cooking_time"/>
+        <result property="coverImage" column="image_url"/>
+        <result property="userId" column="user_id"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+        <result property="authorName" column="nickname"/>
+    </resultMap>
+
+    <select id="findAllPublished" resultMap="recipeResultMap">
+        SELECT r.*, u.nickname
+        FROM recipes r
+        LEFT JOIN users u ON r.user_id = u.id
+        ORDER BY r.create_time DESC
+    </select>
+
+    <select id="findById" parameterType="Integer" resultMap="recipeResultMap">
+        SELECT r.*, u.nickname
+        FROM recipes r
+        LEFT JOIN users u ON r.user_id = u.id
+        WHERE r.id = #{id}
+    </select>
+
+    <select id="findByUserId" parameterType="Integer" resultMap="recipeResultMap">
+        SELECT r.*, u.nickname
+        FROM recipes r
+        LEFT JOIN users u ON r.user_id = u.id
+        WHERE r.user_id = #{userId}
+        ORDER BY r.create_time DESC
+    </select>
+
+    <select id="findByCategory" parameterType="String" resultMap="recipeResultMap">
+        SELECT r.*, u.nickname
+        FROM recipes r
+        LEFT JOIN users u ON r.user_id = u.id
+        WHERE r.category = #{category}
+        ORDER BY r.create_time DESC
+    </select>
+
+    <select id="search" parameterType="String" resultMap="recipeResultMap">
+        SELECT r.*, u.nickname
+        FROM recipes r
+        LEFT JOIN users u ON r.user_id = u.id
+        WHERE r.title LIKE CONCAT('%', #{keyword}, '%') OR r.description LIKE CONCAT('%', #{keyword}, '%')
+        ORDER BY r.create_time DESC
+    </select>
+
+    <insert id="add" parameterType="com.yxy.po.Recipe" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO recipes (title, description, ingredients, steps, category, difficulty, cooking_time, image_url, user_id)
+        VALUES (#{title}, #{description}, #{ingredients}, #{steps}, #{category}, #{difficulty}, #{cookTime}, #{coverImage}, #{userId})
+    </insert>
+
+    <update id="update" parameterType="com.yxy.po.Recipe">
+        UPDATE recipes
+        <set>
+            <if test="title != null">title = #{title},</if>
+            <if test="description != null">description = #{description},</if>
+            <if test="ingredients != null">ingredients = #{ingredients},</if>
+            <if test="steps != null">steps = #{steps},</if>
+            <if test="category != null">category = #{category},</if>
+            <if test="difficulty != null">difficulty = #{difficulty},</if>
+            <if test="cookTime != null">cooking_time = #{cookTime},</if>
+            <if test="coverImage != null">image_url = #{coverImage},</if>
+        </set>
+        WHERE id = #{id}
+    </update>
+
+    <delete id="deleteById" parameterType="Integer">
+        DELETE FROM recipes WHERE id = #{id}
+    </delete>
+
+    <select id="findByPage" resultMap="recipeResultMap">
+        SELECT r.*, u.nickname
+        FROM recipes r
+        LEFT JOIN users u ON r.user_id = u.id
+        ORDER BY r.create_time DESC
+        LIMIT #{offset}, #{pageSize}
+    </select>
+
+    <select id="countTotal" resultType="int">
+        SELECT COUNT(*) FROM recipes
+    </select>
+
+</mapper>
